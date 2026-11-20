@@ -1,10 +1,11 @@
 <!-- ============ NAV ============ -->
+<a class="skip-link" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Primary">
   <a class="nav__brand" href="{{BASE}}index.html" aria-label="MT Frame Studio, home">
     <img class="nav__wordmark" src="{{BASE}}assets/images/logo/wordmark-nav.svg?v=1" alt="MT Frame" width="145" height="24"><span class="nav__studio">Studio</span>
   </a>
-  <button class="nav__toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  <ul class="nav__links">
+  <button class="nav__toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+  <ul class="nav__links" id="nav-links">
     <li><a href="{{BASE}}index.html" class="{{ACTIVE_home}}">Home</a></li>
     <li><a href="{{BASE}}about.html" class="{{ACTIVE_about}}">About</a></li>
     <li><a href="{{GALLERIES}}weddings.html" class="{{ACTIVE_weddings}}">Weddings</a></li>
@@ -12,7 +13,7 @@
     <li><a href="{{GALLERIES}}maternity.html" class="{{ACTIVE_maternity}}">Maternity</a></li>
     <li><a href="{{GALLERIES}}events.html" class="{{ACTIVE_events}}">Events</a></li>
     <li><a href="{{BASE}}investment.html" class="{{ACTIVE_investment}}">Investment</a></li>
-    <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients</a></li>
+    <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients<span class="sr-only"> (opens in a new tab)</span></a></li>
     <li><a href="{{BASE}}contact.html" class="{{ACTIVE_contact}} nav__cta">Inquire</a></li>
   </ul>
 </nav>

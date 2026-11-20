@@ -39,7 +39,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/images/hero/investment.webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=39">
+<link rel="stylesheet" href="assets/css/styles.css?v=40">
 
 <style>
   .page-investment .hero--page { min-height: 60vh; }
@@ -137,7 +137,7 @@
           "name": "How much does a wedding photographer cost in New Hampshire?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At MT Frame Studio, wedding collections begin at $1,200 for intimate weddings and elopements and rise to $4,200 for full-weekend coverage with albums. Pricing depends on coverage hours, travel, and whether an associate photographer is included. We serve Alton, the Lakes Region, the White Mountains, and all of New England."
+            "text": "At MT Frame Studio, wedding collections begin at $1,200 for intimate weddings and elopements and rise to $4,200 for full-weekend coverage with albums. Pricing depends on coverage hours, travel, and whether a second photographer is included. We serve Alton, the Lakes Region, the White Mountains, and all of New England."
           }
         },
         {
@@ -197,12 +197,13 @@
 <body class="page-investment">
 
 <!-- ============ NAV ============ -->
+<a class="skip-link" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Primary">
   <a class="nav__brand" href="index.html" aria-label="MT Frame Studio, home">
     <img class="nav__wordmark" src="assets/images/logo/wordmark-nav.svg?v=1" alt="MT Frame" width="145" height="24"><span class="nav__studio">Studio</span>
   </a>
-  <button class="nav__toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  <ul class="nav__links">
+  <button class="nav__toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+  <ul class="nav__links" id="nav-links">
     <li><a href="index.html" class="">Home</a></li>
     <li><a href="about.html" class="">About</a></li>
     <li><a href="galleries/weddings.html" class="">Weddings</a></li>
@@ -210,12 +211,13 @@
     <li><a href="galleries/maternity.html" class="">Maternity</a></li>
     <li><a href="galleries/events.html" class="">Events</a></li>
     <li><a href="investment.html" class="active">Investment</a></li>
-    <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients</a></li>
+    <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients<span class="sr-only"> (opens in a new tab)</span></a></li>
     <li><a href="contact.html" class=" nav__cta">Inquire</a></li>
   </ul>
 </nav>
 
 
+<main id="main">
 <header class="hero hero--page">
   <div class="hero__bg" style="background-image:url('assets/images/hero/investment.webp')"></div>
   <div class="hero__inner">
@@ -233,7 +235,7 @@
   </div>
 
   <div class="container">
-    <h4 class="center" style="color:var(--gold); margin-bottom:1rem;">Weddings</h4>
+    <h2 class="tiers__h center">Weddings</h2>
     <div class="tiers reveal">
       <div class="tier">
         <img class="tier__img" src="assets/images/weddings/web/16.webp" alt="Couple on a park bench in the afternoon" loading="lazy" decoding="async" style="object-position:center 40%">
@@ -248,7 +250,7 @@
           <li>200+ curated images</li>
           <li>Print release</li>
         </ul>
-        <a href="contact.html?type=Wedding&amp;package=The%20Sonnet" class="btn btn--sm">Inquire</a>
+        <a aria-label="Inquire about The Sonnet wedding collection" href="contact.html?type=Wedding&amp;package=The%20Sonnet" class="btn btn--sm">Inquire</a>
       </div>
 
       <div class="tier tier--featured">
@@ -265,7 +267,7 @@
           <li>Sneak peeks within 72 hours</li>
           <li>Heirloom USB + print release</li>
         </ul>
-        <a href="contact.html?type=Wedding&amp;package=The%20Heirloom" class="btn btn--sm btn--solid">Inquire</a>
+        <a aria-label="Inquire about The Heirloom wedding collection" href="contact.html?type=Wedding&amp;package=The%20Heirloom" class="btn btn--sm btn--solid">Inquire</a>
       </div>
 
       <div class="tier">
@@ -281,7 +283,7 @@
           <li>Fine-art album (30 spread)</li>
           <li>Parent albums available</li>
         </ul>
-        <a href="contact.html?type=Wedding&amp;package=The%20Archive" class="btn btn--sm">Inquire</a>
+        <a aria-label="Inquire about The Archive wedding collection" href="contact.html?type=Wedding&amp;package=The%20Archive" class="btn btn--sm">Inquire</a>
       </div>
     </div>
 
@@ -293,7 +295,7 @@
 
 <section class="section section--alt section--compact">
   <div class="container">
-    <h4 class="center" style="color:var(--gold); margin-bottom:1rem;">Portraits &amp; Maternity</h4>
+    <h2 class="tiers__h center">Portraits &amp; Maternity</h2>
     <div class="tiers reveal">
       <div class="tier">
         <img class="tier__img" src="assets/images/portraits/web/10.webp" alt="A couple laughing at sunset on the mountaintop" loading="lazy" decoding="async" style="object-position:center 30%">
@@ -306,7 +308,7 @@
           <li>Online heirloom gallery</li>
           <li>Print release</li>
         </ul>
-        <a href="contact.html?type=Portrait&amp;package=Mini%20Session" class="btn btn--sm">Inquire</a>
+        <a aria-label="Inquire about the Golden Hour mini session" href="contact.html?type=Portrait&amp;package=Mini%20Session" class="btn btn--sm">Inquire</a>
       </div>
       <div class="tier tier--featured">
         <img class="tier__img" src="assets/images/portraits/web/31.webp" alt="A young family on the front steps" loading="lazy" decoding="async" style="object-position:center 8%">
@@ -319,7 +321,7 @@
           <li>Sneak peeks in 48 hours</li>
           <li>Print release &amp; print credit</li>
         </ul>
-        <a href="contact.html?type=Portrait&amp;package=Signature%20Session" class="btn btn--sm btn--solid">Inquire</a>
+        <a aria-label="Inquire about the Signature full session" href="contact.html?type=Portrait&amp;package=Signature%20Session" class="btn btn--sm btn--solid">Inquire</a>
       </div>
       <div class="tier">
         <img class="tier__img" src="assets/images/maternity/web/01.webp" alt="Maternity portrait in a red dress against autumn color" loading="lazy" decoding="async" style="object-position:center 15%">
@@ -333,7 +335,7 @@
           <li>Guided posing</li>
           <li>Heirloom-quality prints available</li>
         </ul>
-        <a href="contact.html?type=Maternity&amp;package=Maternity%20%26%20Fresh%2048" class="btn btn--sm">Inquire</a>
+        <a aria-label="Inquire about the Maternity and Fresh 48 session" href="contact.html?type=Maternity&amp;package=Maternity%20%26%20Fresh%2048" class="btn btn--sm">Inquire</a>
       </div>
     </div>
   </div>
@@ -346,6 +348,7 @@
     <p>Baby showers, family reunions, rehearsal dinners, engagement parties, brand &amp; headshot
        sessions. Pricing on request. Tell us about your day and we'll put together a custom proposal.</p>
     <a href="contact.html" class="btn">Request Full Pricing Guide</a>
+    <p class="legal-note">Prices shown are starting points. Your quote and contract set the final terms. See how retainers and cancellations work in our <a href="refunds.html">refund policy</a>.</p>
   </div>
 </section>
 
@@ -361,7 +364,7 @@
     <div class="faq reveal">
       <details>
         <summary>How much does a wedding photographer cost in New Hampshire?</summary>
-        <p>At MT Frame Studio, wedding collections begin at $1,200 for intimate weddings and elopements and rise to $4,200 for full-weekend coverage with albums. Pricing depends on coverage hours, travel, and whether an associate photographer is included. We serve Alton, the Lakes Region, the White Mountains, and all of New England.</p>
+        <p>At MT Frame Studio, wedding collections begin at $1,200 for intimate weddings and elopements and rise to $4,200 for full-weekend coverage with albums. Pricing depends on coverage hours, travel, and whether a second photographer is included. We serve Alton, the Lakes Region, the White Mountains, and all of New England.</p>
       </details>
       <details>
         <summary>Where is MT Frame Studio located?</summary>
@@ -391,10 +394,11 @@
   </div>
 </section>
 
-<a class="book-fab" href="contact.html">Inquire <span aria-hidden="true">&rarr;</span></a>
+</main>
 
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
+  <a class="book-fab" href="contact.html">Inquire <span aria-hidden="true">&rarr;</span></a>
   <div class="footer__grid">
     <div>
       <div class="footer__brand"><img src="assets/images/logo/wordmark-reverse.svg?v=1" alt="MT Frame Studio" width="220" height="86"></div>
@@ -402,7 +406,7 @@
       <p style="font-size:.9rem;">Editorial, timeless photography for couples and families. Based in Alton, New Hampshire. Serving the Lakes Region, New England, and destinations worth chasing light with.</p>
     </div>
     <div>
-      <h4>Galleries</h4>
+      <h2 class="footer__h">Galleries</h2>
       <ul>
         <li><a href="galleries/weddings.html">Weddings</a></li>
         <li><a href="galleries/portraits.html">Portraits</a></li>
@@ -411,7 +415,7 @@
       </ul>
     </div>
     <div>
-      <h4>Studio</h4>
+      <h2 class="footer__h">Studio</h2>
       <ul>
         <li><a href="about.html">About</a></li>
         <li><a href="investment.html">Investment</a></li>
@@ -419,21 +423,26 @@
       </ul>
     </div>
     <div>
-      <h4>Connect</h4>
+      <h2 class="footer__h">Connect</h2>
       <ul>
         <li><a href="mailto:trent@mtframestudio.com">trent@mtframestudio.com</a></li>
         <li><a href="mailto:megan@mtframestudio.com">megan@mtframestudio.com</a></li>
-        <li><a href="https://instagram.com/mtframestudio" target="_blank" rel="noopener">@mtframestudio</a></li>
+        <li><a href="https://instagram.com/mtframestudio" target="_blank" rel="noopener">@mtframestudio<span class="sr-only"> on Instagram (opens in a new tab)</span></a></li>
         <li><address style="font-style:normal;display:inline;">Alton, New Hampshire · Lakes Region</address></li>
       </ul>
     </div>
   </div>
   <div class="footer__copy">
-    © <span data-year></span> MT Frame Studio · All photographs &amp; marks © Megan &amp; Trent · Site crafted with care.
+    <nav class="footer__legal" aria-label="Legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="refunds.html">Refunds &amp; Cancellations</a>
+    </nav>
+    © <span data-year></span> MT Frame Studio · Alton, New Hampshire · All photographs &amp; marks © Megan &amp; Trent.
   </div>
 </footer>
 
 
-<script src="assets/js/main.js?v=16"></script>
+<script src="assets/js/main.js?v=17"></script>
 </body>
 </html>

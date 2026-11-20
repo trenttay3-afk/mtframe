@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="{{HERO_IMAGE}}" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/styles.css?v=39">
+<link rel="stylesheet" href="../assets/css/styles.css?v=40">
 
 <script type="application/ld+json">
 {
@@ -86,6 +86,7 @@
 
 {{NAV}}
 
+<main id="main">
 <header class="hero hero--page">
   <div class="hero__bg hero__bg--events" style="background-image:url('{{HERO_IMAGE}}')"></div>
   <div class="hero__inner">
@@ -114,22 +115,24 @@
     <span class="eyebrow">Like what you see?</span>
     <h2>Let's chat about your session.</h2>
     <p>We take a small, deliberate number of bookings each year so every client gets our full attention.
-       Send an inquiry. We'll reply within 48 hours.</p>
+       Send an inquiry. We'll reply within 48 business hours.</p>
     <a href="../contact.html" class="btn btn--solid">Begin Your Inquiry</a>
   </div>
 </section>
 
 <!-- Lightbox -->
-<div class="lightbox" aria-hidden="true">
-  <button class="lightbox__close" aria-label="Close">✕</button>
-  <button class="lightbox__prev" aria-label="Previous">‹</button>
-  <button class="lightbox__next" aria-label="Next">›</button>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+  <button class="lightbox__close" aria-label="Close photo viewer">✕</button>
+  <button class="lightbox__prev" aria-label="Previous photo">‹</button>
+  <button class="lightbox__next" aria-label="Next photo">›</button>
   <img src="" alt="">
-  <div class="lightbox__cap"></div>
+  <div class="lightbox__cap" aria-live="polite"></div>
 </div>
+
+</main>
 
 {{FOOTER}}
 
-<script src="../assets/js/main.js?v=16"></script>
+<script src="../assets/js/main.js?v=17"></script>
 </body>
 </html>

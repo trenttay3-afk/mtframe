@@ -1,7 +1,6 @@
-<a class="book-fab" href="{{BASE}}contact.html">Inquire <span aria-hidden="true">&rarr;</span></a>
-
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
+  <a class="book-fab" href="{{BASE}}contact.html">Inquire <span aria-hidden="true">&rarr;</span></a>
   <div class="footer__grid">
     <div>
       <div class="footer__brand"><img src="{{BASE}}assets/images/logo/wordmark-reverse.svg?v=1" alt="MT Frame Studio" width="220" height="86"></div>
@@ -9,7 +8,7 @@
       <p style="font-size:.9rem;">Editorial, timeless photography for couples and families. Based in Alton, New Hampshire. Serving the Lakes Region, New England, and destinations worth chasing light with.</p>
     </div>
     <div>
-      <h4>Galleries</h4>
+      <h2 class="footer__h">Galleries</h2>
       <ul>
         <li><a href="{{GALLERIES}}weddings.html">Weddings</a></li>
         <li><a href="{{GALLERIES}}portraits.html">Portraits</a></li>
@@ -18,7 +17,7 @@
       </ul>
     </div>
     <div>
-      <h4>Studio</h4>
+      <h2 class="footer__h">Studio</h2>
       <ul>
         <li><a href="{{BASE}}about.html">About</a></li>
         <li><a href="{{BASE}}investment.html">Investment</a></li>
@@ -26,16 +25,21 @@
       </ul>
     </div>
     <div>
-      <h4>Connect</h4>
+      <h2 class="footer__h">Connect</h2>
       <ul>
         <li><a href="mailto:trent@mtframestudio.com">trent@mtframestudio.com</a></li>
         <li><a href="mailto:megan@mtframestudio.com">megan@mtframestudio.com</a></li>
-        <li><a href="https://instagram.com/mtframestudio" target="_blank" rel="noopener">@mtframestudio</a></li>
+        <li><a href="https://instagram.com/mtframestudio" target="_blank" rel="noopener">@mtframestudio<span class="sr-only"> on Instagram (opens in a new tab)</span></a></li>
         <li><address style="font-style:normal;display:inline;">Alton, New Hampshire · Lakes Region</address></li>
       </ul>
     </div>
   </div>
   <div class="footer__copy">
-    © <span data-year></span> MT Frame Studio · All photographs &amp; marks © Megan &amp; Trent · Site crafted with care.
+    <nav class="footer__legal" aria-label="Legal">
+      <a href="{{BASE}}privacy.html">Privacy Policy</a>
+      <a href="{{BASE}}terms.html">Terms of Use</a>
+      <a href="{{BASE}}refunds.html">Refunds &amp; Cancellations</a>
+    </nav>
+    © <span data-year></span> MT Frame Studio · Alton, New Hampshire · All photographs &amp; marks © Megan &amp; Trent.
   </div>
 </footer>
