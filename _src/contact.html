@@ -39,7 +39,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/images/hero/contact.webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=39">
+<link rel="stylesheet" href="assets/css/styles.css?v=40">
 
 <script type="application/ld+json">
 {
@@ -88,13 +88,7 @@
         "contactType": "Customer Inquiry",
         "email": "trent@mtframestudio.com",
         "availableLanguage": ["English"],
-        "areaServed": "US",
-        "hoursAvailable": {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "09:00",
-          "closes": "18:00"
-        }
+        "areaServed": "US"
       }
     }
   ]
@@ -105,6 +99,7 @@
 
 {{NAV}}
 
+<main id="main">
 <header class="hero hero--page">
   <div class="hero__bg" style="background-image:url('assets/images/hero/contact.webp'); background-position: center 40%;"></div>
   <div class="hero__inner">
@@ -123,6 +118,7 @@
          We'll reply within 48 business hours with a full pricing guide and next steps.</p>
 
       <form id="contact-form" class="form form--clean" novalidate aria-label="Inquiry form">
+        <p class="form-legend"><abbr title="required" aria-hidden="true">*</abbr> marks a required field. Everything else is optional.</p>
         <!-- Honeypot (hidden from humans; bots will fill it) -->
         <div class="hp-field" aria-hidden="true">
           <label for="c-website">Website</label>
@@ -139,13 +135,14 @@
         <div class="form-step">
           <p class="form-step__title"><span>01</span> About you</p>
           <div class="f-field">
-            <label for="c-name">Your name(s) <abbr title="required">*</abbr></label>
-            <input id="c-name" name="name" type="text" required autocomplete="name" placeholder="e.g. Sarah &amp; James">
+            <label for="c-name">Your name(s) <abbr title="required" aria-hidden="true">*</abbr></label>
+            <input id="c-name" name="name" type="text" required aria-required="true" autocomplete="name" placeholder="e.g. Sarah &amp; James">
           </div>
           <div class="f-row">
             <div class="f-field">
-              <label for="c-email">Email <abbr title="required">*</abbr></label>
-              <input id="c-email" name="email" type="email" required autocomplete="email" placeholder="you@email.com">
+              <label for="c-email">Email <abbr title="required" aria-hidden="true">*</abbr></label>
+              <input id="c-email" name="email" type="email" required aria-required="true" autocomplete="email" aria-describedby="c-email-hint" placeholder="you@email.com">
+              <span id="c-email-hint" class="sr-only">We use this only to reply to your inquiry.</span>
             </div>
             <div class="f-field">
               <label for="c-phone">Phone <span class="f-opt">optional</span></label>
@@ -158,7 +155,7 @@
           <p class="form-step__title"><span>02</span> Your session</p>
           <div class="f-row">
             <div class="f-field">
-              <label for="c-type">Session type <abbr title="required">*</abbr></label>
+              <label for="c-type">Session type <abbr title="required" aria-hidden="true">*</abbr></label>
               <select id="c-type" name="type" required>
                 <option value="Wedding">Wedding</option>
                 <option value="Engagement">Engagement</option>
@@ -169,12 +166,12 @@
               </select>
             </div>
             <div class="f-field">
-              <label for="c-date">Date or season</label>
+              <label for="c-date">Date or season <span class="f-opt">optional</span></label>
               <input id="c-date" name="date" type="text" placeholder="e.g. June 2027, or fall">
             </div>
           </div>
           <div class="f-field">
-            <label for="c-loc">Location or venue</label>
+            <label for="c-loc">Location or venue <span class="f-opt">optional</span></label>
             <input id="c-loc" name="location" type="text" placeholder="Town, venue, or 'still deciding'">
           </div>
 
@@ -182,7 +179,7 @@
           <fieldset class="branch" data-branch="Wedding" hidden>
             <legend>Wedding details</legend>
             <div class="f-field f-field--half">
-              <label for="c-guests">Guest count</label>
+              <label for="c-guests">Guest count <span class="f-opt">optional</span></label>
               <select id="c-guests" name="guests">
                 <option value="">Select…</option>
                 <option>Elopement / under 20</option>
@@ -196,7 +193,7 @@
           <fieldset class="branch" data-branch="Portrait,Engagement" hidden>
             <legend>Session details</legend>
             <div class="f-field">
-              <label for="c-subjects">Who's in the session?</label>
+              <label for="c-subjects">Who's in the session? <span class="f-opt">optional</span></label>
               <input id="c-subjects" name="subjects" type="text" placeholder="e.g. couple, family of five, solo">
             </div>
           </fieldset>
@@ -204,11 +201,11 @@
             <legend>Maternity details</legend>
             <div class="f-row">
               <div class="f-field">
-                <label for="c-due">Due date</label>
+                <label for="c-due">Due date <span class="f-opt">optional</span></label>
                 <input id="c-due" name="due_date" type="text" placeholder="e.g. March 2027">
               </div>
               <div class="f-field">
-                <label for="c-f48">Add a Fresh 48 newborn visit?</label>
+                <label for="c-f48">Add a Fresh 48 newborn visit? <span class="f-opt">optional</span></label>
                 <select id="c-f48" name="fresh48">
                   <option value="">Select…</option>
                   <option>Yes, include Fresh 48</option>
@@ -221,7 +218,7 @@
           <fieldset class="branch" data-branch="Event" hidden>
             <legend>Event details</legend>
             <div class="f-field">
-              <label for="c-evtype">What's the occasion?</label>
+              <label for="c-evtype">What's the occasion? <span class="f-opt">optional</span></label>
               <input id="c-evtype" name="event_type" type="text" placeholder="Baby shower, rehearsal dinner, reunion…">
             </div>
           </fieldset>
@@ -230,8 +227,8 @@
         <div class="form-step form-step--last">
           <p class="form-step__title"><span>03</span> The details</p>
           <div class="f-field">
-            <label for="c-msg">Tell us about it <abbr title="required">*</abbr></label>
-            <textarea id="c-msg" name="message" required placeholder="Your people, your plans, the feeling you're after…"></textarea>
+            <label for="c-msg">Tell us about it <abbr title="required" aria-hidden="true">*</abbr></label>
+            <textarea id="c-msg" name="message" required aria-required="true" placeholder="Your people, your plans, the feeling you're after…"></textarea>
           </div>
           <div class="f-row">
             <div class="f-field">
@@ -263,9 +260,10 @@
           </div>
         </div>
 
-        <button type="submit" class="btn btn--solid btn--full">Send inquiry &rarr;</button>
-        <p class="form-note">We reply within 48 business hours.</p>
         <div class="form-status" aria-live="polite" role="status"></div>
+        <button type="submit" class="btn btn--solid btn--full">Send inquiry <span aria-hidden="true">&rarr;</span></button>
+        <p class="form-note">We reply within 48 business hours.</p>
+        <p class="form-consent">By sending this inquiry you agree that we may use the details above to reply to you and plan your session. We never sell or share them for marketing. Read our <a href="privacy.html">Privacy Policy</a>.</p>
       </form>
     </div>
 
@@ -275,16 +273,16 @@
       <h2 style="font-size:1.6rem;">The quicker route.</h2>
 
       <div style="margin-top:1.5rem; padding-bottom:1.5rem; border-bottom:1px solid var(--line);">
-        <h4 style="margin-bottom:.4rem;">Email</h4>
+        <h3 class="aside-h">Email</h3>
         <a href="mailto:trent@mtframestudio.com" style="font-size:1rem;">trent@mtframestudio.com</a><br>
         <a href="mailto:megan@mtframestudio.com" style="font-size:1rem;">megan@mtframestudio.com</a>
       </div>
       <div style="padding:1.5rem 0; border-bottom:1px solid var(--line);">
-        <h4 style="margin-bottom:.4rem;">Instagram</h4>
-        <a href="https://instagram.com/mtframestudio" style="font-size:1rem;">@mtframestudio</a>
+        <h3 class="aside-h">Instagram</h3>
+        <a href="https://instagram.com/mtframestudio" rel="noopener" style="font-size:1rem;">@mtframestudio<span class="sr-only"> on Instagram</span></a>
       </div>
       <div style="padding:1.5rem 0; border-bottom:1px solid var(--line);">
-        <h4 style="margin-bottom:.4rem;">Based In</h4>
+        <h3 class="aside-h">Based In</h3>
         <address style="font-style:normal;margin:0;">
           <strong style="color:var(--gold-bright);font-weight:500;">Alton, New Hampshire</strong><br>
           <span style="color:var(--mute);font-size:.9rem;">On the southern shore of Lake Winnipesaukee.</span><br>
@@ -292,7 +290,7 @@
         </address>
       </div>
       <div style="padding:1.5rem 0;">
-        <h4 style="margin-bottom:.4rem;">Response Window</h4>
+        <h3 class="aside-h">Response Window</h3>
         <p style="margin:0;">Inquiries answered within 48 business hours. During wedding season (May through October), please allow up to three days.</p>
       </div>    </aside>
   </div>
@@ -301,7 +299,7 @@
 <!-- Floating success modal shown after a successful Formspree submit -->
 <div id="success-modal" class="success-modal" role="dialog" aria-modal="true" aria-labelledby="success-modal-title" aria-hidden="true">
   <div class="success-modal__card" role="document">
-    <button type="button" class="success-modal__x" data-close-success aria-label="Close">&times;</button>
+    <button type="button" class="success-modal__x" data-close-success aria-label="Close confirmation">&times;</button>
     <div class="success-modal__icon" aria-hidden="true">
       <svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg">
         <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
@@ -317,7 +315,7 @@
     <ol class="success-steps">
       <li><strong>Within 48 business hours</strong> we'll write back personally, with our pricing guide and our availability for your date.</li>
       <li><strong>A short call or coffee</strong> to hear about your plans and answer every question. No pressure.</li>
-      <li><strong>Reserve your date</strong> with a simple contract and retainer, and we'll take it from there.</li>
+      <li><strong>Reserve your date</strong> by accepting your quote and paying a retainer, and we'll take it from there.</li>
     </ol>
     <p class="success-modal__meta">
       In the meantime, feel free to wander through our
@@ -328,8 +326,10 @@
   </div>
 </div>
 
+</main>
+
 {{FOOTER}}
 
-<script src="assets/js/main.js?v=16"></script>
+<script src="assets/js/main.js?v=17"></script>
 </body>
 </html>

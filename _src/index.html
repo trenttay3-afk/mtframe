@@ -57,7 +57,7 @@
 <link rel="preload" as="image" href="assets/images/hero/home-mobile.webp" media="(max-width: 720px)" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="assets/css/styles.css?v=39">
+<link rel="stylesheet" href="assets/css/styles.css?v=40">
 
 <!-- Schema.org: LocalBusiness (ProfessionalService) + WebSite + Organization + People -->
 <script type="application/ld+json">
@@ -121,19 +121,6 @@
         "geoMidpoint": { "@type": "GeoCoordinates", "latitude": 43.4528, "longitude": -71.2387 },
         "geoRadius": "250000"
       },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "09:00",
-          "closes": "18:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Saturday", "Sunday"],
-          "description": "Weekends typically reserved for weddings and portrait sessions. By appointment."
-        }
-      ],
       "knowsAbout": [
         "Wedding Photography",
         "Portrait Photography",
@@ -190,7 +177,7 @@
       "name": "Megan",
       "jobTitle": "Photographer & Co-Founder",
       "worksFor": { "@id": "https://mtframestudio.com/#business" },
-      "image": "https://mtframestudio.com/assets/images/portraits/05.jpg",
+      "image": { "@type": "ImageObject", "url": "https://mtframestudio.com/assets/images/about_photo/MT.jpg", "creditText": "Anna Solo", "creator": { "@type": "Person", "name": "Anna Solo" } },
       "address": { "@type": "PostalAddress", "addressLocality": "Alton", "addressRegion": "NH", "addressCountry": "US" }
     },
     {
@@ -199,7 +186,7 @@
       "name": "Trent",
       "jobTitle": "Photographer & Co-Founder",
       "worksFor": { "@id": "https://mtframestudio.com/#business" },
-      "image": "https://mtframestudio.com/assets/images/portraits/05.jpg",
+      "image": { "@type": "ImageObject", "url": "https://mtframestudio.com/assets/images/about_photo/MT.jpg", "creditText": "Anna Solo", "creator": { "@type": "Person", "name": "Anna Solo" } },
       "address": { "@type": "PostalAddress", "addressLocality": "Alton", "addressRegion": "NH", "addressCountry": "US" }
     },
     {
@@ -209,12 +196,7 @@
       "name": "MT Frame Studio",
       "description": "Editorial wedding and portrait photography by Megan & Trent. Based in Alton, NH.",
       "publisher": { "@id": "https://mtframestudio.com/#business" },
-      "inLanguage": "en-US",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://mtframestudio.com/?q={search_term_string}",
-        "query-input": "required name=search_term_string"
-      }
+      "inLanguage": "en-US"
     },
     {
       "@type": "WebPage",
@@ -234,6 +216,7 @@
 
 {{NAV}}
 
+<main id="main">
 <!-- ============ HERO (trimmed — see INTRO below for location + secondary CTAs) ============ -->
 <header class="hero">
   <div class="hero__bg hero__bg--home"></div>
@@ -248,7 +231,7 @@
       <a href="galleries/index.html" class="btn btn--solid">View the Galleries</a>
     </div>
   </div>
-  <div class="hero__scroll">scroll</div>
+  <div class="hero__scroll" aria-hidden="true">scroll</div>
 </header>
 
 <!-- ============ INTRO (location strip + studio intro) ============ -->
@@ -334,14 +317,14 @@
 <!-- ============ ABOUT SPLIT ============ -->
 <section class="section section--alt">
   <div class="container split">
-    <div class="split__img reveal" style="background-image:url('assets/images/about_photo/MT.webp')" role="img" aria-label="Megan and Trent of MT Frame Studio"></div>
+    <div class="split__img reveal" style="background-image:url('assets/images/about_photo/MT.webp')" role="img" aria-label="Megan and Trent of MT Frame Studio. Photo by Anna Solo."><span class="photo-credit" aria-hidden="true">Photo by Anna Solo</span></div>
     <div class="reveal">
       <span class="eyebrow">The Photographers</span>
       <span class="rule"></span>
       <h2>Hi, we're Megan &amp; Trent.</h2>
       <p>
-        We're a married photography duo based in <strong style="color:var(--gold-bright);font-weight:500;">Alton, New Hampshire</strong>, and we shoot every wedding,
-        portrait, and maternity session together. Two sets of eyes means we catch both the
+        We're a married photography duo based in <strong style="color:var(--gold-bright);font-weight:500;">Alton, New Hampshire</strong>, and we photograph
+        together whenever we can. Two sets of eyes means we catch both the
         vow and the reaction to the vow. The sweeping frame and the quiet one, at the same time.
       </p>
       <p>
@@ -361,7 +344,7 @@
     <h2 style="margin-bottom:.4rem;">On the feed.</h2>
     <a href="https://instagram.com/mtframestudio" target="_blank" rel="noopener"
        style="display:inline-flex;align-items:center;gap:.5rem;color:var(--gold-bright);font-family:var(--serif);font-style:italic;font-size:1.4rem;">
-      @mtframestudio
+      @mtframestudio<span class="sr-only"> on Instagram (opens in a new tab)</span>
     </a>
   </div>
 
@@ -380,12 +363,12 @@
 
   <div class="container center" style="margin-top:1.8rem;">
     <a href="https://instagram.com/mtframestudio" target="_blank" rel="noopener" class="btn btn--sm">
-      <svg style="vertical-align:-3px;margin-right:.4rem;" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <svg aria-hidden="true" focusable="false" style="vertical-align:-3px;margin-right:.4rem;" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <rect x="2" y="2" width="20" height="20" rx="5"></rect>
         <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
         <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
       </svg>
-      Follow on Instagram
+      Follow on Instagram<span class="sr-only"> (opens in a new tab)</span>
     </a>
   </div>
 </section>
@@ -400,8 +383,10 @@
   </div>
 </section>
 
+</main>
+
 {{FOOTER}}
 
-<script src="assets/js/main.js?v=16"></script>
+<script src="assets/js/main.js?v=17"></script>
 </body>
 </html>

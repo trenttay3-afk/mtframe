@@ -263,4 +263,25 @@
     <image:image><image:loc>https://mtframestudio.com/assets/images/events/07.jpg</image:loc><image:caption>Under the tent, MT Frame Studio</image:caption></image:image>
     <image:image><image:loc>https://mtframestudio.com/assets/images/events/08.jpg</image:loc><image:caption>Welcome-home cake, MT Frame Studio</image:caption></image:image>
   </url>
+  <url>
+    <loc>https://mtframestudio.com/privacy.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://mtframestudio.com/terms.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://mtframestudio.com/refunds.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
 </urlset>

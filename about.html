@@ -40,7 +40,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/images/hero/about.webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=39">
+<link rel="stylesheet" href="assets/css/styles.css?v=40">
 
 <script type="application/ld+json">
 {
@@ -114,12 +114,13 @@
 <body>
 
 <!-- ============ NAV ============ -->
+<a class="skip-link" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Primary">
   <a class="nav__brand" href="index.html" aria-label="MT Frame Studio, home">
     <img class="nav__wordmark" src="assets/images/logo/wordmark-nav.svg?v=1" alt="MT Frame" width="145" height="24"><span class="nav__studio">Studio</span>
   </a>
-  <button class="nav__toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  <ul class="nav__links">
+  <button class="nav__toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+  <ul class="nav__links" id="nav-links">
     <li><a href="index.html" class="">Home</a></li>
     <li><a href="about.html" class="active">About</a></li>
     <li><a href="galleries/weddings.html" class="">Weddings</a></li>
@@ -127,12 +128,13 @@
     <li><a href="galleries/maternity.html" class="">Maternity</a></li>
     <li><a href="galleries/events.html" class="">Events</a></li>
     <li><a href="investment.html" class="">Investment</a></li>
-    <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients</a></li>
+    <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients<span class="sr-only"> (opens in a new tab)</span></a></li>
     <li><a href="contact.html" class=" nav__cta">Inquire</a></li>
   </ul>
 </nav>
 
 
+<main id="main">
 <header class="hero hero--page">
   <div class="hero__bg" style="background-image:url('assets/images/hero/about.webp')"></div>
   <div class="hero__inner">
@@ -143,7 +145,7 @@
 
 <section class="section">
   <div class="container split">
-    <div class="split__img reveal" style="background-image:url('assets/images/about_photo/MT.webp')" role="img" aria-label="Megan and Trent walking a rocky Maine beach at sunset, MT Frame Studio"></div>
+    <div class="split__img reveal" style="background-image:url('assets/images/about_photo/MT.webp')" role="img" aria-label="Megan and Trent walking a rocky Maine beach at sunset. Photo by Anna Solo."><span class="photo-credit" aria-hidden="true">Photo by Anna Solo</span></div>
     <div class="reveal">
       <span class="eyebrow">Meet Megan &amp; Trent</span>
       <span class="rule"></span>
@@ -183,17 +185,17 @@
 
     <div class="philosophy-grid reveal">
       <div>
-        <h4>Light First</h4>
+        <h3 class="aside-h">Light First</h3>
         <p>Light is the subject. Pose, place, expression all serve it.
            When light is right, a photograph can hold a lifetime.</p>
       </div>
       <div>
-        <h4>Unposed, Not Unplanned</h4>
+        <h3 class="aside-h">Unposed, Not Unplanned</h3>
         <p>We don't stage emotion. We set up the environment for it to happen naturally, then
            we watch closely and press the shutter when we see you.</p>
       </div>
       <div>
-        <h4>Heirloom, Not Content</h4>
+        <h3 class="aside-h">Heirloom, Not Content</h3>
         <p>Your gallery is not a feed. It's a family artifact. We edit it like we're making a small,
            quiet museum of your people.</p>
       </div>
@@ -210,7 +212,7 @@
       <li>
         <span class="step-num">01</span>
         <h3>Inquire &amp; Connect</h3>
-        <p>Send a note through the inquiry form. We'll reply within 48 hours with a full pricing guide and a time to chat.</p>
+        <p>Send a note through the inquiry form. We'll reply within 48 business hours with a full pricing guide and a time to chat.</p>
       </li>
       <li>
         <span class="step-num">02</span>
@@ -220,7 +222,7 @@
       <li>
         <span class="step-num">03</span>
         <h3>Reserve</h3>
-        <p>A signed contract &amp; retainer locks your date on the calendar. We only take a limited number of weddings each year.</p>
+        <p>Accepting your written quote and paying a retainer locks your date on the calendar. We only take a limited number of weddings each year.</p>
       </li>
       <li>
         <span class="step-num">04</span>
@@ -237,10 +239,11 @@
   </div>
 </section>
 
-<a class="book-fab" href="contact.html">Inquire <span aria-hidden="true">&rarr;</span></a>
+</main>
 
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
+  <a class="book-fab" href="contact.html">Inquire <span aria-hidden="true">&rarr;</span></a>
   <div class="footer__grid">
     <div>
       <div class="footer__brand"><img src="assets/images/logo/wordmark-reverse.svg?v=1" alt="MT Frame Studio" width="220" height="86"></div>
@@ -248,7 +251,7 @@
       <p style="font-size:.9rem;">Editorial, timeless photography for couples and families. Based in Alton, New Hampshire. Serving the Lakes Region, New England, and destinations worth chasing light with.</p>
     </div>
     <div>
-      <h4>Galleries</h4>
+      <h2 class="footer__h">Galleries</h2>
       <ul>
         <li><a href="galleries/weddings.html">Weddings</a></li>
         <li><a href="galleries/portraits.html">Portraits</a></li>
@@ -257,7 +260,7 @@
       </ul>
     </div>
     <div>
-      <h4>Studio</h4>
+      <h2 class="footer__h">Studio</h2>
       <ul>
         <li><a href="about.html">About</a></li>
         <li><a href="investment.html">Investment</a></li>
@@ -265,21 +268,26 @@
       </ul>
     </div>
     <div>
-      <h4>Connect</h4>
+      <h2 class="footer__h">Connect</h2>
       <ul>
         <li><a href="mailto:trent@mtframestudio.com">trent@mtframestudio.com</a></li>
         <li><a href="mailto:megan@mtframestudio.com">megan@mtframestudio.com</a></li>
-        <li><a href="https://instagram.com/mtframestudio" target="_blank" rel="noopener">@mtframestudio</a></li>
+        <li><a href="https://instagram.com/mtframestudio" target="_blank" rel="noopener">@mtframestudio<span class="sr-only"> on Instagram (opens in a new tab)</span></a></li>
         <li><address style="font-style:normal;display:inline;">Alton, New Hampshire · Lakes Region</address></li>
       </ul>
     </div>
   </div>
   <div class="footer__copy">
-    © <span data-year></span> MT Frame Studio · All photographs &amp; marks © Megan &amp; Trent · Site crafted with care.
+    <nav class="footer__legal" aria-label="Legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="refunds.html">Refunds &amp; Cancellations</a>
+    </nav>
+    © <span data-year></span> MT Frame Studio · Alton, New Hampshire · All photographs &amp; marks © Megan &amp; Trent.
   </div>
 </footer>
 
 
-<script src="assets/js/main.js?v=16"></script>
+<script src="assets/js/main.js?v=17"></script>
 </body>
 </html>

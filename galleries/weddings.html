@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="../assets/images/weddings/web/hero.webp?v=a1a1" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/styles.css?v=39">
+<link rel="stylesheet" href="../assets/css/styles.css?v=40">
 
 <script type="application/ld+json">
 {
@@ -103,12 +103,13 @@
 <body>
 
 <!-- ============ NAV ============ -->
+<a class="skip-link" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Primary">
   <a class="nav__brand" href="../index.html" aria-label="MT Frame Studio, home">
     <img class="nav__wordmark" src="../assets/images/logo/wordmark-nav.svg?v=1" alt="MT Frame" width="145" height="24"><span class="nav__studio">Studio</span>
   </a>
-  <button class="nav__toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  <ul class="nav__links">
+  <button class="nav__toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+  <ul class="nav__links" id="nav-links">
     <li><a href="../index.html" class="">Home</a></li>
     <li><a href="../about.html" class="">About</a></li>
     <li><a href="weddings.html" class="active">Weddings</a></li>
@@ -116,12 +117,13 @@
     <li><a href="maternity.html" class="">Maternity</a></li>
     <li><a href="events.html" class="">Events</a></li>
     <li><a href="../investment.html" class="">Investment</a></li>
-    <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients</a></li>
+    <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients<span class="sr-only"> (opens in a new tab)</span></a></li>
     <li><a href="../contact.html" class=" nav__cta">Inquire</a></li>
   </ul>
 </nav>
 
 
+<main id="main">
 <header class="hero hero--page">
   <div class="hero__bg hero__bg--weddings" style="background-image:url('../assets/images/weddings/web/hero.webp?v=a1a1')"></div>
   <div class="hero__inner">
@@ -222,24 +224,25 @@
     <span class="eyebrow">Like what you see?</span>
     <h2>Let's chat about your session.</h2>
     <p>We take a small, deliberate number of bookings each year so every client gets our full attention.
-       Send an inquiry. We'll reply within 48 hours.</p>
+       Send an inquiry. We'll reply within 48 business hours.</p>
     <a href="../contact.html" class="btn btn--solid">Begin Your Inquiry</a>
   </div>
 </section>
 
 <!-- Lightbox -->
-<div class="lightbox" aria-hidden="true">
-  <button class="lightbox__close" aria-label="Close">✕</button>
-  <button class="lightbox__prev" aria-label="Previous">‹</button>
-  <button class="lightbox__next" aria-label="Next">›</button>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+  <button class="lightbox__close" aria-label="Close photo viewer">✕</button>
+  <button class="lightbox__prev" aria-label="Previous photo">‹</button>
+  <button class="lightbox__next" aria-label="Next photo">›</button>
   <img src="" alt="">
-  <div class="lightbox__cap"></div>
+  <div class="lightbox__cap" aria-live="polite"></div>
 </div>
 
-<a class="book-fab" href="../contact.html">Inquire <span aria-hidden="true">&rarr;</span></a>
+</main>
 
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
+  <a class="book-fab" href="../contact.html">Inquire <span aria-hidden="true">&rarr;</span></a>
   <div class="footer__grid">
     <div>
       <div class="footer__brand"><img src="../assets/images/logo/wordmark-reverse.svg?v=1" alt="MT Frame Studio" width="220" height="86"></div>
@@ -247,7 +250,7 @@
       <p style="font-size:.9rem;">Editorial, timeless photography for couples and families. Based in Alton, New Hampshire. Serving the Lakes Region, New England, and destinations worth chasing light with.</p>
     </div>
     <div>
-      <h4>Galleries</h4>
+      <h2 class="footer__h">Galleries</h2>
       <ul>
         <li><a href="weddings.html">Weddings</a></li>
         <li><a href="portraits.html">Portraits</a></li>
@@ -256,7 +259,7 @@
       </ul>
     </div>
     <div>
-      <h4>Studio</h4>
+      <h2 class="footer__h">Studio</h2>
       <ul>
         <li><a href="../about.html">About</a></li>
         <li><a href="../investment.html">Investment</a></li>
@@ -264,21 +267,26 @@
       </ul>
     </div>
     <div>
-      <h4>Connect</h4>
+      <h2 class="footer__h">Connect</h2>
       <ul>
         <li><a href="mailto:trent@mtframestudio.com">trent@mtframestudio.com</a></li>
         <li><a href="mailto:megan@mtframestudio.com">megan@mtframestudio.com</a></li>
-        <li><a href="https://instagram.com/mtframestudio" target="_blank" rel="noopener">@mtframestudio</a></li>
+        <li><a href="https://instagram.com/mtframestudio" target="_blank" rel="noopener">@mtframestudio<span class="sr-only"> on Instagram (opens in a new tab)</span></a></li>
         <li><address style="font-style:normal;display:inline;">Alton, New Hampshire · Lakes Region</address></li>
       </ul>
     </div>
   </div>
   <div class="footer__copy">
-    © <span data-year></span> MT Frame Studio · All photographs &amp; marks © Megan &amp; Trent · Site crafted with care.
+    <nav class="footer__legal" aria-label="Legal">
+      <a href="../privacy.html">Privacy Policy</a>
+      <a href="../terms.html">Terms of Use</a>
+      <a href="../refunds.html">Refunds &amp; Cancellations</a>
+    </nav>
+    © <span data-year></span> MT Frame Studio · Alton, New Hampshire · All photographs &amp; marks © Megan &amp; Trent.
   </div>
 </footer>
 
 
-<script src="../assets/js/main.js?v=16"></script>
+<script src="../assets/js/main.js?v=17"></script>
 </body>
 </html>

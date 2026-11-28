@@ -49,6 +49,9 @@ PAGES: dict[str, str | None] = {
     "about.html":      "about",
     "investment.html": "investment",
     "contact.html":    "contact",
+    "privacy.html":    "legal",
+    "terms.html":      "legal",
+    "refunds.html":    "legal",
     "404.html":        None,
 }
 

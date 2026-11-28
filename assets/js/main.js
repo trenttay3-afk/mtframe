@@ -147,7 +147,7 @@
       fig.setAttribute("role", "button");
       fig.setAttribute(
         "aria-label",
-        "View " + (fig.querySelector("figcaption")?.textContent || "photo") + " in lightbox"
+        "View photo " + (i + 1) + " of " + figures.length + ": " + (fig.querySelector("figcaption")?.textContent || "photograph")
       );
       fig.addEventListener("click", () => open(i));
       fig.addEventListener("keydown", (e) => {
@@ -234,7 +234,14 @@
       if (e.target === successModal) closeSuccessModal();
     });
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && successModal.classList.contains("open")) closeSuccessModal();
+      if (!successModal.classList.contains("open")) return;
+      if (e.key === "Escape") closeSuccessModal();
+      else if (e.key === "Tab") {
+        const f = Array.from(successModal.querySelectorAll("a[href], button"));
+        const first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
     });
   }
 
@@ -313,6 +320,14 @@
       syncBranches();
     }
 
+    // Clear a field's error state as soon as the visitor fixes it.
+    form.addEventListener("input", (e) => {
+      const el = e.target;
+      if (el.getAttribute && el.getAttribute("aria-invalid") && el.checkValidity()) {
+        el.removeAttribute("aria-invalid");
+      }
+    });
+
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       const statusEl = form.querySelector(".form-status");
@@ -326,6 +341,28 @@
         return;
       }
 
+      // Validate before sending. The form is `novalidate` so the browser's
+      // bubbles don't fire; we mark fields ourselves, announce the problem in
+      // the live region, and move focus to the first field that needs fixing.
+      const required = Array.from(form.querySelectorAll("[required]")).filter((el) => !el.disabled);
+      const invalid = required.filter((el) => !el.checkValidity());
+      required.forEach((el) => el.removeAttribute("aria-invalid"));
+      if (invalid.length) {
+        invalid.forEach((el) => el.setAttribute("aria-invalid", "true"));
+        const names = invalid.map((el) => {
+          const lab = form.querySelector('label[for="' + el.id + '"]');
+          return lab ? lab.firstChild.textContent.trim() : el.name;
+        });
+        statusEl.classList.add("is-error");
+        statusEl.textContent =
+          (invalid[0].type === "email" && invalid[0].value
+            ? "Please enter a valid email address"
+            : "Please fill in: " + names.join(", ")) + ".";
+        invalid[0].focus();
+        return;
+      }
+      statusEl.classList.remove("is-error");
+
       // Build the FormData that actually gets sent. We append the pretty
       // subject line and Reply-To header directly onto the FormData so
       // Formspree picks them up (setting them on a sibling object did nothing).
@@ -336,7 +373,6 @@
       const emailVal = fd.get("email");
       if (emailVal) fd.set("_replyto", emailVal);
 
-      statusEl.style.color = "var(--gold)";
       statusEl.textContent = "Sending…";
       if (submitBtn) submitBtn.disabled = true;
 
@@ -371,7 +407,7 @@
           } catch (_) {
             /* non-JSON response — keep the HTTP status line */
           }
-          statusEl.style.color = "#a6402e";
+          statusEl.classList.add("is-error");
           statusEl.textContent =
             detail +
             ". Please email trent@mtframestudio.com directly.";
@@ -379,7 +415,7 @@
           console.warn("[MT Frame Studio] Formspree submission failed:", detail);
         }
       } catch (err) {
-        statusEl.style.color = "#a6402e";
+        statusEl.classList.add("is-error");
         statusEl.textContent =
           "Network error: " +
           (err && err.message ? err.message : "unknown") +
