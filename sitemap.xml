@@ -5,7 +5,7 @@
 
   <url>
     <loc>https://mtframestudio.com/</loc>
-    <lastmod>2026-04-18</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -17,7 +17,7 @@
 
   <url>
     <loc>https://mtframestudio.com/about.html</loc>
-    <lastmod>2026-04-18</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -28,7 +28,7 @@
 
   <url>
     <loc>https://mtframestudio.com/investment.html</loc>
-    <lastmod>2026-04-18</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -39,7 +39,7 @@
 
   <url>
     <loc>https://mtframestudio.com/contact.html</loc>
-    <lastmod>2026-04-18</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -49,8 +49,15 @@
   </url>
 
   <url>
+    <loc>https://mtframestudio.com/galleries/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://mtframestudio.com/galleries/weddings.html</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -117,7 +124,7 @@
 
   <url>
     <loc>https://mtframestudio.com/galleries/portraits.html</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -184,7 +191,7 @@
 
   <url>
     <loc>https://mtframestudio.com/galleries/maternity.html</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -251,7 +258,7 @@
 
   <url>
     <loc>https://mtframestudio.com/galleries/events.html</loc>
-    <lastmod>2026-04-18</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image><image:loc>https://mtframestudio.com/assets/images/events/01.jpg</image:loc><image:caption>Mommy to Bee, MT Frame Studio event photography</image:caption></image:image>
@@ -265,21 +272,21 @@
   </url>
   <url>
     <loc>https://mtframestudio.com/privacy.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
     <loc>https://mtframestudio.com/terms.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
     <loc>https://mtframestudio.com/refunds.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

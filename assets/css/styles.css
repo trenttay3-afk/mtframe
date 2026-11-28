@@ -382,8 +382,10 @@ h1 em, h2 em, h3 em, h1 .italic, h2 .italic, h3 .italic { font-family: var(--ser
 }
 /* Homepage hero: landscape desktop crop → portrait mobile crop (keeps subject centered) */
 .hero__bg--home { background-image: url('../images/hero/home.webp'); }
+.hero__bg--about { background-image: url('../images/hero/about.webp'); }
 @media (max-width: 720px) {
   .hero__bg--home { background-image: url('../images/hero/home-mobile.webp'); }
+  .hero__bg--about { background-image: url('../images/hero/about-mobile.webp'); }
 }
 /* Portraits hero: subject's head sits high in the frame. On the wide/short
    desktop hero a centered crop clips the top of her head — anchor higher so
@@ -667,7 +669,7 @@ h1 em, h2 em, h3 em, h1 .italic, h2 .italic, h3 .italic { font-family: var(--ser
 .tier + .tier { border-left: 1px solid var(--line); }
 @media (max-width: 900px) { .tier + .tier { border-left: 0; } .tier { padding: 0; } }
 .tier__img {
-  display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover;
+  display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
   margin-bottom: 1.6rem; transition: filter .4s var(--ease);
   filter: saturate(.92);
 }
