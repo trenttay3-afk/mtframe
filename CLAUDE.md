@@ -12,8 +12,7 @@ The repo root **is** the site root (the README's `cd website` is stale — there
 
 ```bash
 python build.py            # regenerate top-level HTML + sync gallery chrome
-python -m http.server 8765
-# http://127.0.0.1:8765
+python3 serve.py           # http://127.0.0.1:8765 (resolves clean URLs like GitHub Pages)
 ```
 
 There is no test suite and no linter. `build.py` is idempotent — safe to run anytime.
@@ -42,6 +41,7 @@ python3 build_galleries.py   # emits galleries/{weddings,portraits,maternity,eve
 - **JS is a single vanilla IIFE**: `assets/js/main.js` (nav toggle, reveal-on-scroll, lightbox keyboard nav ←/→/Esc, contact form → Formspree with client-side validation; nothing is stored in the browser).
 - **Legal pages**: `_src/privacy.html`, `_src/terms.html`, `_src/refunds.html` (linked from the footer partial). The privacy policy lists every third-party service the site loads; update it whenever one is added or removed (analytics, embeds, fonts, form backend). The site sets no cookies, so there is no consent banner; adding any tracker changes that.
 - **Accessibility**: every page has a skip link (nav partial) targeting `<main id="main">`; keep new pages wrapped in it. `galleries/index.html` is hand-maintained, so mirror nav/footer partial changes there.
+- **Clean URLs**: every internal link, canonical, og:url, JSON-LD URL and sitemap entry uses extensionless, root-absolute paths (`/`, `/about`, `/galleries/`, `/galleries/weddings`). Files stay `about.html` etc.; GitHub Pages serves them at the clean path. Never link to `index.html` or add `.html` to a new link. Use `serve.py` locally, since plain `http.server` can't resolve them.
 - **SEO**: per-page JSON-LD blocks (`LocalBusiness`, `WebSite`, `AboutPage`, `ContactPage`, `Service`, `ImageGallery`), plus `sitemap.xml` with `<image:image>` entries. When adding/removing gallery photos, regenerate gallery pages **and** hand-update `sitemap.xml`.
 - **Deployment hint**: `.nojekyll` at the root — intended for GitHub Pages.
 

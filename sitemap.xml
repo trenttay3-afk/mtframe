@@ -16,7 +16,7 @@
   </url>
 
   <url>
-    <loc>https://mtframestudio.com/about.html</loc>
+    <loc>https://mtframestudio.com/about</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
@@ -27,7 +27,7 @@
   </url>
 
   <url>
-    <loc>https://mtframestudio.com/investment.html</loc>
+    <loc>https://mtframestudio.com/investment</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
@@ -38,7 +38,7 @@
   </url>
 
   <url>
-    <loc>https://mtframestudio.com/contact.html</loc>
+    <loc>https://mtframestudio.com/contact</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -56,7 +56,7 @@
   </url>
 
   <url>
-    <loc>https://mtframestudio.com/galleries/weddings.html</loc>
+    <loc>https://mtframestudio.com/galleries/weddings</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
@@ -123,7 +123,7 @@
   </url>
 
   <url>
-    <loc>https://mtframestudio.com/galleries/portraits.html</loc>
+    <loc>https://mtframestudio.com/galleries/portraits</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -190,7 +190,7 @@
   </url>
 
   <url>
-    <loc>https://mtframestudio.com/galleries/maternity.html</loc>
+    <loc>https://mtframestudio.com/galleries/maternity</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -257,7 +257,7 @@
   </url>
 
   <url>
-    <loc>https://mtframestudio.com/galleries/events.html</loc>
+    <loc>https://mtframestudio.com/galleries/events</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -271,21 +271,21 @@
     <image:image><image:loc>https://mtframestudio.com/assets/images/events/08.jpg</image:loc><image:caption>Welcome-home cake, MT Frame Studio</image:caption></image:image>
   </url>
   <url>
-    <loc>https://mtframestudio.com/privacy.html</loc>
+    <loc>https://mtframestudio.com/privacy</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://mtframestudio.com/terms.html</loc>
+    <loc>https://mtframestudio.com/terms</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://mtframestudio.com/refunds.html</loc>
+    <loc>https://mtframestudio.com/refunds</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

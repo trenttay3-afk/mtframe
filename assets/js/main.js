@@ -437,7 +437,7 @@
   /* ---------- Floating "Inquire" button on phones ---------- */
   const fab = document.querySelector(".book-fab");
   if (fab) {
-    const onContact = /contact\.html/.test(location.pathname);
+    const onContact = /\/contact(\.html)?\/?$/.test(location.pathname);
     const update = () => {
       const show = !onContact && window.scrollY > window.innerHeight * 0.8;
       fab.classList.toggle("show", show);
