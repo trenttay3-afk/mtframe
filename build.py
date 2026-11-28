@@ -101,6 +101,9 @@ def render_partial(template: str, active_key: str | None, is_gallery: bool, subd
     out = template.replace("{{BASE}}", base).replace("{{GALLERIES}}", galleries)
     for key in NAV_KEYS:
         out = out.replace("{{ACTIVE_" + key + "}}", "active" if key == active_key else "")
+    # The "Galleries" menu item is active on the galleries index and on every gallery page.
+    in_galleries = active_key == "galleries" or active_key in GALLERIES
+    out = out.replace("{{ACTIVE_galleries}}", "active" if in_galleries else "")
     return out
 
 

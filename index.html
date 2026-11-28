@@ -53,11 +53,11 @@
 <!-- Performance: preconnect & preload LCP hero -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="assets/images/hero/home.webp" media="(min-width: 721px)" fetchpriority="high">
-<link rel="preload" as="image" href="assets/images/hero/home-mobile.webp" media="(max-width: 720px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/images/hero/wedding.webp" media="(min-width: 721px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/images/hero/wedding-mobile.webp" media="(max-width: 720px)" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="assets/css/styles.css?v=41">
+<link rel="stylesheet" href="assets/css/styles.css?v=42">
 
 <!-- Schema.org: LocalBusiness (ProfessionalService) + WebSite + Organization + People -->
 <script type="application/ld+json">
@@ -224,10 +224,15 @@
   <ul class="nav__links" id="nav-links">
     <li><a href="/" class="active">Home</a></li>
     <li><a href="/about" class="">About</a></li>
-    <li><a href="/galleries/weddings" class="">Weddings</a></li>
-    <li><a href="/galleries/portraits" class="">Portraits</a></li>
-    <li><a href="/galleries/maternity" class="">Maternity</a></li>
-    <li><a href="/galleries/events" class="">Events</a></li>
+    <li class="nav__group">
+      <a href="/galleries/" class="">Galleries</a>
+      <ul class="nav__sub">
+        <li><a href="/galleries/weddings" class="">Weddings</a></li>
+        <li><a href="/galleries/portraits" class="">Portraits</a></li>
+        <li><a href="/galleries/maternity" class="">Maternity</a></li>
+        <li><a href="/galleries/events" class="">Events</a></li>
+      </ul>
+    </li>
     <li><a href="/investment" class="">Investment</a></li>
     <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients<span class="sr-only"> (opens in a new tab)</span></a></li>
     <li><a href="/contact" class=" nav__cta">Inquire</a></li>
@@ -239,7 +244,7 @@
 <!-- ============ HERO (trimmed — see INTRO below for location + secondary CTAs) ============ -->
 <header class="hero">
   <div class="hero__bg hero__bg--home"></div>
-  <div class="hero__slide" style="background-image:url('assets/images/portraits/web/02.webp'); background-position: 50% 33%;"></div>
+  <div class="hero__slide" style="background-image:url('assets/images/hero/home.webp'); background-position: 62% 50%;"></div>
   <div class="hero__slide" style="background-image:url('assets/images/maternity/web/21.webp'); background-position: 50% 40%;"></div>
   <div class="hero__slide" style="background-image:url('assets/images/portraits/web/25.webp'); background-position: 56% 40%;"></div>
   <div class="hero__inner">
@@ -263,7 +268,7 @@
       MT Frame Studio is a husband-and-wife photography duo built around one idea:
       the most beautiful images are never staged. They're <em class="italic">noticed</em>.
       From vow-lit weddings to first-light portraits and the slow ache of pregnancy,
-      we watch for in-between moments. The glance before the kiss. The breath before the laugh.
+      we watch for the in-between moments.
     </p>
     <p class="lead lead--place">
       Based in <strong style="color:var(--gold-bright);font-weight:500;">Alton, New Hampshire</strong>.
@@ -395,7 +400,7 @@
 <!-- ============ CTA ============ -->
 <section class="section section--alt">
   <div class="container center max-readable reveal">
-    <span class="eyebrow">Now booking 2026 &amp; 2027</span>
+    <span class="eyebrow">Now booking 2027 &amp; 2028</span>
     <h2 style="margin-bottom:1.2rem;">Let's make something beautiful.</h2>
     <p>We keep our calendar small on purpose. Reach out to check availability and request a full pricing guide.</p>
     <a href="/contact" class="btn btn--solid">Inquire About Your Date</a>

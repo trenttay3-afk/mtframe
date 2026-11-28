@@ -8,10 +8,15 @@
   <ul class="nav__links" id="nav-links">
     <li><a href="/" class="{{ACTIVE_home}}">Home</a></li>
     <li><a href="/about" class="{{ACTIVE_about}}">About</a></li>
-    <li><a href="/galleries/weddings" class="{{ACTIVE_weddings}}">Weddings</a></li>
-    <li><a href="/galleries/portraits" class="{{ACTIVE_portraits}}">Portraits</a></li>
-    <li><a href="/galleries/maternity" class="{{ACTIVE_maternity}}">Maternity</a></li>
-    <li><a href="/galleries/events" class="{{ACTIVE_events}}">Events</a></li>
+    <li class="nav__group">
+      <a href="/galleries/" class="{{ACTIVE_galleries}}">Galleries</a>
+      <ul class="nav__sub">
+        <li><a href="/galleries/weddings" class="{{ACTIVE_weddings}}">Weddings</a></li>
+        <li><a href="/galleries/portraits" class="{{ACTIVE_portraits}}">Portraits</a></li>
+        <li><a href="/galleries/maternity" class="{{ACTIVE_maternity}}">Maternity</a></li>
+        <li><a href="/galleries/events" class="{{ACTIVE_events}}">Events</a></li>
+      </ul>
+    </li>
     <li><a href="/investment" class="{{ACTIVE_investment}}">Investment</a></li>
     <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients<span class="sr-only"> (opens in a new tab)</span></a></li>
     <li><a href="/contact" class="{{ACTIVE_contact}} nav__cta">Inquire</a></li>

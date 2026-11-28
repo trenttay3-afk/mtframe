@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="../assets/images/weddings/web/hero.webp?v=a1a1" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/styles.css?v=41">
+<link rel="stylesheet" href="../assets/css/styles.css?v=42">
 
 <script type="application/ld+json">
 {
@@ -112,10 +112,15 @@
   <ul class="nav__links" id="nav-links">
     <li><a href="/" class="">Home</a></li>
     <li><a href="/about" class="">About</a></li>
-    <li><a href="/galleries/weddings" class="active">Weddings</a></li>
-    <li><a href="/galleries/portraits" class="">Portraits</a></li>
-    <li><a href="/galleries/maternity" class="">Maternity</a></li>
-    <li><a href="/galleries/events" class="">Events</a></li>
+    <li class="nav__group">
+      <a href="/galleries/" class="active">Galleries</a>
+      <ul class="nav__sub">
+        <li><a href="/galleries/weddings" class="active">Weddings</a></li>
+        <li><a href="/galleries/portraits" class="">Portraits</a></li>
+        <li><a href="/galleries/maternity" class="">Maternity</a></li>
+        <li><a href="/galleries/events" class="">Events</a></li>
+      </ul>
+    </li>
     <li><a href="/investment" class="">Investment</a></li>
     <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients<span class="sr-only"> (opens in a new tab)</span></a></li>
     <li><a href="/contact" class=" nav__cta">Inquire</a></li>

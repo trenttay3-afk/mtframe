@@ -39,7 +39,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/images/hero/investment.webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=41">
+<link rel="stylesheet" href="assets/css/styles.css?v=42">
 
 <style>
   .page-investment .hero--page { min-height: 60vh; }
@@ -206,10 +206,15 @@
   <ul class="nav__links" id="nav-links">
     <li><a href="/" class="">Home</a></li>
     <li><a href="/about" class="">About</a></li>
-    <li><a href="/galleries/weddings" class="">Weddings</a></li>
-    <li><a href="/galleries/portraits" class="">Portraits</a></li>
-    <li><a href="/galleries/maternity" class="">Maternity</a></li>
-    <li><a href="/galleries/events" class="">Events</a></li>
+    <li class="nav__group">
+      <a href="/galleries/" class="">Galleries</a>
+      <ul class="nav__sub">
+        <li><a href="/galleries/weddings" class="">Weddings</a></li>
+        <li><a href="/galleries/portraits" class="">Portraits</a></li>
+        <li><a href="/galleries/maternity" class="">Maternity</a></li>
+        <li><a href="/galleries/events" class="">Events</a></li>
+      </ul>
+    </li>
     <li><a href="/investment" class="active">Investment</a></li>
     <li><a href="https://gallery.mtframestudio.com" target="_blank" rel="noopener">Clients<span class="sr-only"> (opens in a new tab)</span></a></li>
     <li><a href="/contact" class=" nav__cta">Inquire</a></li>
@@ -241,7 +246,7 @@
         <img class="tier__img" src="assets/images/weddings/web/16.webp" width="1600" height="2400" alt="Couple on a park bench in the afternoon" loading="lazy" decoding="async" style="object-position:center 40%">
         <span class="tier__badge">The Sonnet</span>
         <h3>Intimate &amp; Elopement</h3>
-        <div class="tier__price">$1200<small> /starting</small></div>
+        <div class="tier__price">$1,200<small> /starting</small></div>
         <ul class="tier__list">
           <li>Up to 4 hours of coverage</li>
           <li>Single photographer</li>
@@ -257,7 +262,7 @@
         <img class="tier__img" src="assets/images/weddings/web/05.webp" width="1600" height="2400" alt="The first look" loading="lazy" decoding="async" style="object-position:center 20%">
         <span class="tier__badge">The Full Day</span>
         <h3>The Heirloom</h3>
-        <div class="tier__price">$2500<small> /starting</small></div>
+        <div class="tier__price">$2,500<small> /starting</small></div>
         <ul class="tier__list">
           <li>8 hours of coverage</li>
           <li>Two photographers</li>
@@ -274,7 +279,7 @@
         <img class="tier__img" src="assets/images/weddings/web/01.webp" width="2400" height="1600" alt="Just married, the whole lawn cheering" loading="lazy" decoding="async" style="object-position:center 35%">
         <span class="tier__badge">The Archive</span>
         <h3>Full Weekend</h3>
-        <div class="tier__price">$4200<small> /starting</small></div>
+        <div class="tier__price">$4,200<small> /starting</small></div>
         <ul class="tier__list">
           <li>Rehearsal + wedding day + brunch</li>
           <li>Two photographers</li>

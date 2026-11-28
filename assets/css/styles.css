@@ -288,6 +288,24 @@ h1 em, h2 em, h3 em, h1 .italic, h2 .italic, h3 .italic { font-family: var(--ser
 }
 .nav__cta::after { display: none; }
 
+/* Galleries dropdown: opens on hover or keyboard focus (desktop).
+   In the phone menu (below) the four galleries are listed under it. */
+.nav__group { position: relative; }
+.nav__sub {
+  position: absolute; top: 100%; left: -1.25rem;
+  list-style: none; margin: 0; padding: 1.1rem 1.25rem;
+  display: flex; flex-direction: column; gap: .9rem;
+  min-width: 11rem;
+  background: rgb(30 25 21 / .96);
+  border: 1px solid rgb(201 171 120 / .22);
+  opacity: 0; visibility: hidden; transform: translateY(-4px);
+  transition: opacity .2s var(--ease), transform .2s var(--ease), visibility .2s;
+}
+.nav__group:hover .nav__sub,
+.nav__group:focus-within .nav__sub { opacity: 1; visibility: visible; transform: none; }
+.nav__links .nav__sub a { font-size: .74rem; text-shadow: none; white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .nav__sub { transition: none; transform: none; } }
+
 /* Admin dashboard uses a minimal inline-always nav (just 2 items),
    overriding the mobile-hidden default. */
 .nav__links.nav__links--inline {
@@ -344,6 +362,14 @@ h1 em, h2 em, h3 em, h1 .italic, h2 .italic, h3 .italic { font-family: var(--ser
     color: var(--paper);
   }
   .nav__links a.active { color: var(--gold); }
+  .nav__group { display: flex; flex-direction: column; align-items: center; }
+  .nav__sub {
+    position: static; opacity: 1; visibility: visible; transform: none;
+    background: none; border: 0; padding: 1rem 0 0; min-width: 0;
+    align-items: center; gap: .85rem;
+  }
+  .nav__links .nav__sub a { font-size: .9rem; color: rgb(242 234 223 / .75); }
+  .nav__links .nav__sub a.active { color: var(--gold); }
 
   /* Animate the hamburger into an X when the menu is open */
   .nav.open .nav__toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
@@ -381,10 +407,10 @@ h1 em, h2 em, h3 em, h1 .italic, h2 .italic, h3 .italic { font-family: var(--ser
   animation: heroBreathe 18s ease-in-out infinite alternate;
 }
 /* Homepage hero: landscape desktop crop → portrait mobile crop (keeps subject centered) */
-.hero__bg--home { background-image: url('../images/hero/home.webp'); }
+.hero__bg--home { background-image: url('../images/hero/wedding.webp'); background-position: 60% 40%; }
 .hero__bg--about { background-image: url('../images/hero/about.webp'); }
 @media (max-width: 720px) {
-  .hero__bg--home { background-image: url('../images/hero/home-mobile.webp'); }
+  .hero__bg--home { background-image: url('../images/hero/wedding-mobile.webp'); background-position: center; }
   .hero__bg--about { background-image: url('../images/hero/about-mobile.webp'); }
 }
 /* Portraits hero: subject's head sits high in the frame. On the wide/short
