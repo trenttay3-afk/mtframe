@@ -734,6 +734,11 @@ h1 em, h2 em, h3 em, h1 .italic, h2 .italic, h3 .italic { font-family: var(--ser
   max-width: 1000px;
   margin: 0 auto;
 }
+.quotes--three { grid-template-columns: repeat(3, 1fr); max-width: 1160px; gap: 3rem; }
+.quote p { text-wrap: pretty; }
+.quotes__source { margin: 2.5rem auto 0; font-size: .9rem; color: var(--mute); }
+.quotes__source a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1000px) { .quotes--three { grid-template-columns: 1fr; max-width: 640px; } }
 @media (max-width: 780px) { .quotes { grid-template-columns: 1fr; } }
 .quote {
   margin: 0;
